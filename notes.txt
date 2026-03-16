@@ -1,0 +1,2 @@
+Git helps  to track project changes 
+We are learning how to apply git commands
